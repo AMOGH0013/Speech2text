@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+celery
+pika
+sqlmodel
+git+https://github.com/openai/whisper.git
+python-dotenv
+fastapi
